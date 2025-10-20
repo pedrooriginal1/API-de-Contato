@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - DevRise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header-principal">
+    <div class="logo-container">
+    <img src="img/DevRiseLogo.jpg" alt="Logo DevRise" class="logo-img">
+    <h1 class="logo-text"><span class="bn-azul">Dev</span>Rise</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+ <main class="contato">
+  <h2>Entre em Contato</h2>
+
+  <form onsubmit="enviarMensagem(event)">
+    <label>Nome:</label>
+    <input type="text" id="nome" required>
+
+    <label>Email:</label>
+    <input type="email" id="email">
+
+    <label>Mensagem:</label>
+    <textarea id="mensagem" rows="4" required></textarea>
+
+    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+  </form>
+</main>
+
+<a href="https://api.whatsapp.com/send?phone=5511963906384" target="_blank" class="btn-whatsapp-fixo">
+  <img src="IMG/WhatsAppLogo.jpg" alt="WhatsApp" width="28">
+</a>
+  <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h4 id="sobre">Nossa Empresa</h4>
+            <p>DevRise
+O futuro é logo ali.</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Redes Sociais</h4>
+            <ul class="social-links">
+                <li>
+                    <a href="https://www.instagram.com/devi.rise/" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4 id="contato">Endereço</h4>
+            <p>São Paulo - SP</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 DevRise. Todos os direitos reservados.</p>
+    </div>
+</footer>
+            <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+            <script src="script.js"></script>
+
+
+</body>
+</html>
